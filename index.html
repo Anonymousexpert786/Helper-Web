@@ -1,0 +1,228 @@
+<!doctype html>
+
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>প্রফেশনাল ইউনিক — Portfolio</title>
+  <meta name="description" content="প্রফেশনাল ও ইউনিক ওয়েবসাইট — কাস্টম ডিজাইন ও সিএসএস অ্যানিমেশনসহ" />
+  <style>
+    :root{
+      --bg-1: #0b1220; --bg-2: #071026; --card: rgba(255,255,255,0.04);
+      --accent-a: #6c5ce7; --accent-b: #ff6b6b; --accent-c:#ffd166;
+      --glass-border: rgba(255,255,255,0.06);
+      --muted: rgba(255,255,255,0.65);
+      --radius-lg: 18px;
+      --container: 1100px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;background:linear-gradient(180deg,var(--bg-1),var(--bg-2));color:#e6eef8; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      -webkit-tap-highlight-color:transparent;
+      line-height:1.45;
+    }/* container */
+.wrap{max-width:var(--container);margin:0 auto;padding:28px}
+
+/* NAV */
+nav{display:flex;align-items:center;justify-content:space-between;padding:6px 0}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--accent-a),var(--accent-b));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;box-shadow:0 6px 20px rgba(0,0,0,0.6)}
+.brand h1{margin:0;font-size:16px}
+.brand p{margin:0;font-size:12px;color:var(--muted)}
+.menu{display:flex;gap:20px;align-items:center}
+.menu a{color:var(--muted);text-decoration:none;font-size:14px}
+.menu a:hover{color:#fff}
+.btn{background:linear-gradient(90deg,var(--accent-a),#9b6df0);padding:10px 14px;border-radius:12px;color:white;text-decoration:none;font-weight:600}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:1fr 480px;gap:36px;align-items:center;padding:40px 0}
+.hero h2{font-size:36px;margin:0;line-height:1.03}
+.hero .subtitle{color:var(--muted);margin-top:14px;max-width:520px}
+.hero .actions{margin-top:24px;display:flex;gap:12px}
+.stat-grid{display:flex;gap:18px;margin-top:22px}
+.stat{background:transparent;border:1px solid var(--glass-border);padding:10px 12px;border-radius:12px}
+.stat strong{display:block;color:#fff}
+
+/* showcase card */
+.showcase{position:relative;padding:26px;border-radius:22px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));border:1px solid var(--glass-border);backdrop-filter: blur(8px);overflow:hidden}
+.showcase .top{display:flex;gap:14px;align-items:center}
+.showcase .square{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent-a),var(--accent-b));display:flex;align-items:center;justify-content:center;font-weight:700}
+.showcase .meta p{margin:0;color:var(--muted)}
+.showcase .features{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.pill{padding:10px;border-radius:10px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.02)}
+.live-preview{margin-top:14px;padding:12px;border-radius:12px;background:linear-gradient(90deg,var(--accent-a),var(--accent-b));text-align:center;cursor:pointer;transform:translateY(0);transition:transform .18s}
+.live-preview:hover{transform:translateY(-6px)}
+
+/* blobs */
+.blob{position:absolute;border-radius:50%;filter:blur(36px);opacity:0.42;mix-blend-mode:screen}
+.blob.a{width:240px;height:240px;right:-80px;top:-80px;background:linear-gradient(135deg,#ff6b6b,#ffd166);animation:spin 40s linear infinite}
+.blob.b{width:160px;height:160px;left:-60px;bottom:-40px;background:linear-gradient(135deg,#6c5ce7,#c77dff);animation:spin-rev 28s linear infinite}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes spin-rev{from{transform:rotate(360deg)}to{transform:rotate(0deg)}}
+
+/* services */
+section h3{font-size:20px;margin:0}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:14px}
+.card{padding:18px;border-radius:14px;background:rgba(255,255,255,0.02);border:1px solid var(--glass-border)}
+
+/* portfolio */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:14px}
+.project{border-radius:12px;padding:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.03));min-height:150px}
+
+/* about + contact */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.package{padding:16px;border-radius:12px;background:rgba(255,255,255,0.03)}
+
+/* contact form */
+form{display:flex;flex-direction:column;gap:10px}
+input,textarea{padding:12px;border-radius:10px;border:1px solid var(--glass-border);background:transparent;color:inherit;outline:none}
+button[type=submit]{padding:12px;border-radius:10px;border:none;background:linear-gradient(90deg,var(--accent-a),#9b6df0);color:white;font-weight:700;cursor:pointer}
+
+footer{border-top:1px solid rgba(255,255,255,0.04);margin-top:28px;padding:18px 0;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center}
+
+/* responsive */
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr}
+  .menu{display:none}
+  .logo{width:48px;height:48px}
+}
+@media (max-width:560px){
+  .wrap{padding:18px}
+  .hero h2{font-size:28px}
+  .two-col{grid-template-columns:1fr}
+}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <div class="brand">
+        <div class="logo">ইউ</div>
+        <div>
+          <h1>প্রফেশনাল ইউনিক</h1>
+          <p>Creative Web Solutions</p>
+        </div>
+      </div>
+      <div class="menu">
+        <a href="#services">সেবা</a>
+        <a href="#work">পোর্টফোলিও</a>
+        <a href="#about">আমার সম্পর্কে</a>
+        <a class="btn" href="#contact">যোগাযোগ</a>
+      </div>
+      <div class="mobile-menu"> <!-- simple mobile placeholder -->
+        <button onclick="alert('মোবাইল মেনু এখনো সংযুক্ত করা হয়নি — বললে যোগ করে দেব।')" class="btn">মেনু</button>
+      </div>
+    </nav><header class="hero">
+  <div>
+    <h2>একদম নতুন ওয়ার্ল্ড‑ক্লাস ওয়েবসাইট — <span style="color:var(--accent-c);">ডিজাইন + অ্যানিমেশন</span></h2>
+    <p class="subtitle">আমি আপনার ব্র্যান্ডের জন্য ইউনিক, দ্রুত লোডিং, এবং সম্পূর্ণ রেস্পন্সিভ ওয়েবসাইট বানাবো — সাবল্ট মাইক্রো‑অ্যানিমেশন, SEO‑মাইন্ডেড কোড এবং কাস্টম কন্টেন্টসহ।</p>
+
+    <div class="actions">
+      <a class="btn" href="#contact">Hire Me</a>
+      <a href="#work" style="padding:10px 14px;border-radius:12px;border:1px solid var(--glass-border);text-decoration:none;color:var(--muted)">পোর্টফোলিও দেখুন</a>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat"><strong>10+</strong><span style="color:var(--muted);font-size:13px">প্রজেক্ট</span></div>
+      <div class="stat"><strong>5+</strong><span style="color:var(--muted);font-size:13px">ডিজাইন টেমপ্লেট</span></div>
+      <div class="stat"><strong>100%</strong><span style="color:var(--muted);font-size:13px">রেস্পন্সিভ</span></div>
+    </div>
+  </div>
+
+  <div>
+    <div class="showcase">
+      <div class="blob a"></div>
+      <div class="blob b"></div>
+
+      <div class="top">
+        <div class="square">UI</div>
+        <div class="meta">
+          <h3 style="margin:0">কাস্টম ল্যান্ডিং পেজ</h3>
+          <p style="margin:6px 0;color:var(--muted)">স্মার্ট লেআউট এবং সাবল্ট অ্যানিমেশন দিয়ে নির্মিত</p>
+        </div>
+      </div>
+
+      <div class="features">
+        <div class="pill"><small style="color:var(--muted)">লাইটওয়েট কোড</small><div style="font-weight:700">ওপটিমাইজড লোড</div></div>
+        <div class="pill"><small style="color:var(--muted)">অ্যানিমেশন</small><div style="font-weight:700">মাইক্রো‑ইন্টার‌্যাকশন</div></div>
+      </div>
+
+      <div class="live-preview" onclick="alert('লাইভ প্রিভিউ ফিচার: তুমি চাইলে আমি একটি GitHub Pages ডেমো সেটআপ করে দেব।')">লাইভ প্রিভিউ দেখুন</div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <h3>আমার সেবা</h3>
+  <div class="services">
+    <div class="card"><h4>কাস্টম ওয়েবসাইট</h4><p style="color:var(--muted);font-size:13px">পিওর HTML/CSS/JS — SEO‑ফ্রেন্ডলি ও দ্রুত।</p></div>
+    <div class="card"><h4>UI/UX ডিজাইন</h4><p style="color:var(--muted);font-size:13px">প্রোটোটাইপ থেকে ফাইনাল ডিজাইন পর্যন্ত।</p></div>
+    <div class="card"><h4>অ্যানিমেটেড ল্যান্ডিং</h4><p style="color:var(--muted);font-size:13px">সাবল্ট মাইক্রো‑অ্যানিমেশন ও ইন্টার‌্যাকশন।</p></div>
+  </div>
+</section>
+
+<section id="work">
+  <h3 style="margin-top:22px">সম্প্রতি কাজ</h3>
+  <div class="grid">
+    <article class="project"><h4>প্রজেক্ট ১</h4><p style="color:var(--muted)">রেস্পন্সিভ ল্যান্ডিং পেজ, কাস্টম অ্যানিমেশন, দ্রুত লোডিং।</p></article>
+    <article class="project"><h4>প্রজেক্ট ২</h4><p style="color:var(--muted)">UI Kit এবং প্রোটোটাইপ ডেলিভারি।</p></article>
+    <article class="project"><h4>প্রজেক্ট ৩</h4><p style="color:var(--muted)">ই-কমার্স ল্যান্ডিং এবং পেইজ অপ্টিমাইজেশন।</p></article>
+  </div>
+</section>
+
+<section id="about" style="margin-top:22px">
+  <div class="two-col">
+    <div>
+      <h3>আমার সম্পর্কে</h3>
+      <p style="color:var(--muted)">আমি একজন ফ্রন্ট‑এন্ড ডেভেলপার ও ডিজাইনার — ব্যাবহারপ যোগ ইন্টারফেস বানাতে পছন্দ করি যেখানে ভিজিটররা তৎক্ষণাৎ আকর্ষিত হয়।</p>
+      <ul style="color:var(--muted);font-size:14px">
+        <li>কাস্টম ওয়েব অ্যাপ</li>
+        <li>ল্যান্ডিং পেজ ও ই‑কমার্স</li>
+        <li>পারফরম্যান্স অপ্টিমাইজেশন</li>
+      </ul>
+    </div>
+    <div>
+      <div class="package">
+        <h4>প্রফেশনাল সার্ভিস প্যাকেজ</h4>
+        <ol style="color:var(--muted)">
+          <li>ডিজাইন + ডেভেলপ — ফুল ডেলিভারি</li>
+          <li>১৫ দিনের সাপোর্ট</li>
+          <li>হোস্টিং সেটআপ অপশন</li>
+        </ol>
+        <div style="margin-top:10px;display:flex;gap:8px">
+          <button class="btn" onclick="alert('বুকিং: আমাকে তোমার প্রজেক্টের বিবরণ পাঠাও — আমি কোটেশন তৈরি করব।')">বুকিং</button>
+          <button style="padding:10px;border-radius:10px;border:1px solid var(--glass-border);background:transparent;color:var(--muted)">কোটি লিস্ট</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="margin-top:22px">
+  <h3>যোগাযোগ</h3>
+  <div class="two-col" style="margin-top:12px;align-items:start">
+    <div>
+      <p style="color:var(--muted)">প্রকল্পের বিবরণ পাঠাও — আমি দ্রুত উত্তর দেব।</p>
+      <p style="color:var(--muted)"><strong>Email:</strong> email@example.com<br><strong>Phone:</strong> +91 9XXXXXXXXX</p>
+    </div>
+    <form onsubmit="event.preventDefault(); alert('ধন্যবাদ — আমি শীঘ্রই উত্তর দেব। (এই ফর্মটি ডেমো।)');">
+      <input required placeholder="তোমার নাম" />
+      <input required placeholder="ইমেল (you@domain.com)" />
+      <textarea required rows="4" placeholder="প্রজেক্টের সংক্ষিপ্ত বর্ণনা"></textarea>
+      <button type="submit">পাঠান</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div>© <span id="year"></span> প্রফেশনাল ইউনিক — সব অধিকার সংরক্ষিত</div>
+  <div style="display:flex;gap:10px;color:var(--muted)">LinkedIn · GitHub · Email</div>
+</footer>
+
+  </div>  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
